@@ -1,0 +1,45 @@
+{
+  "status": "font_binaries_included",
+  "families": [
+    {
+      "family": "Alexandria",
+      "script": "Arabic",
+      "role": "display/headlines",
+      "files": [
+        "Alexandria/Alexandria-VariableFont_wght.ttf",
+        "Alexandria/static/Alexandria-Regular.ttf",
+        "Alexandria/static/Alexandria-Medium.ttf",
+        "Alexandria/static/Alexandria-SemiBold.ttf",
+        "Alexandria/static/Alexandria-Bold.ttf",
+        "Alexandria/static/Alexandria-ExtraBold.ttf"
+      ],
+      "license": "OFL",
+      "license_file": "Alexandria/OFL.txt"
+    },
+    {
+      "family": "Amiri",
+      "script": "Arabic",
+      "role": "quranic text / classical cards",
+      "files": [
+        "Amiri/Amiri-Regular.ttf",
+        "Amiri/Amiri-Bold.ttf"
+      ],
+      "license": "OFL",
+      "license_file": "Amiri/OFL.txt"
+    },
+    {
+      "family": "IBM Plex Sans Arabic",
+      "script": "Arabic",
+      "role": "body/captions/subtitles",
+      "files": [
+        "IBM_Plex_Sans_Arabic/IBMPlexSansArabic-Regular.ttf",
+        "IBM_Plex_Sans_Arabic/IBMPlexSansArabic-Medium.ttf",
+        "IBM_Plex_Sans_Arabic/IBMPlexSansArabic-SemiBold.ttf",
+        "IBM_Plex_Sans_Arabic/IBMPlexSansArabic-Bold.ttf"
+      ],
+      "license": "OFL",
+      "license_file": "IBM_Plex_Sans_Arabic/OFL.txt"
+    }
+  ],
+  "implementation_note": "Fonts are bundled, not automatically installed into external editors or runtimes. Register/embed them in the actual rendering environment and verify output."
+}
