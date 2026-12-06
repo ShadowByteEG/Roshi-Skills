@@ -1,0 +1,4 @@
+interface:
+  display_name: "Muse Video Production"
+  short_description: "Produce polished videos with continuity, sound, captions, and QC"
+  default_prompt: "Use Muse to plan, produce, quality-check, and package a professional video."
