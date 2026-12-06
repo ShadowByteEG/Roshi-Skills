@@ -30,7 +30,7 @@
 **2️⃣ ابعته للإيجنت** مع الرسالة دي:
 
 ```text
-ثبّت المهارة دي من المستودع ده: https://github.com/Neraura-Labs/muse-video-skill/tree/main
+ثبّت المهارة دي من المستودع ده: https://github.com/ShadowByteEG/Roshi-Skills/tree/main/Muse_Video_Production_Skill_v2.3
 ```
 
 **3️⃣ استنى تأكيد الإيجنت** إن المهارة اتثبتت. لازم المجلدات دي تفضل كلها مع بعض لأنها جزء من المهارة: `references/` `fonts/` `examples/` `audio_assets/` `agents/`
