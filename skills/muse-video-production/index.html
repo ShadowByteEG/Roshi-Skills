@@ -75,6 +75,9 @@ nav a:hover,nav a:focus-visible{background:var(--teal-soft);color:var(--teal);ou
 .sidebar a:hover{background:var(--teal-soft);color:var(--teal)}
 .sidebar a.current{background:var(--teal-soft);color:var(--teal);border-inline-start:3px solid var(--teal)}
 .side-foot{margin-top:auto;padding:16px 20px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.side-brand{display:inline-flex;align-items:center;gap:10px}
+.sidebar-head .brand-mark{width:28px;height:28px;border-radius:8px}
+.brand-mark{width:36px;height:36px;border-radius:10px;flex:none}
 .overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:15;opacity:0;pointer-events:none;transition:opacity .3s}
 .overlay.show{opacity:1;pointer-events:auto}
 body.menu-open{overflow:hidden}
@@ -191,7 +194,7 @@ footer .rights{margin:12px 0 0;font-size:15px}
 <div class="overlay" id="overlay"></div>
 <aside class="sidebar" id="sidebar" aria-label="القائمة الجانبية">
   <div class="sidebar-head">
-    <strong>Roshi-Skills</strong>
+    <span class="side-brand"><img class="brand-mark" src="../../assets/shadowbyteeg-avatar.webp" alt="ShadowByteEG"><strong>Roshi-Skills</strong></span>
     <button type="button" class="sidebar-close" id="sidebar-close" aria-label="إغلاق القائمة">✕</button>
   </div>
   <div class="side-label">التنقل</div>
