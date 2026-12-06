@@ -1,5 +1,7 @@
 # Roshi-Skills
 
+![ShadowByteEG](assets/shadowbyteeg-logo.webp)
+
 مجموعة مهارات احترافية للإيجنت من ShadowByteEG — كل مهارة حزمة كاملة جاهزة للتثبيت: تعليمات واضحة، وقوالب، ومراجع، وأدوات مساعدة. اختار المهارة اللي تناسب شغلك، ثبّتها من مجلدها، وابدأ.
 
 الموقع: https://shadowbyteeg.github.io/Roshi-Skills/
